@@ -107,3 +107,66 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Build folders
+[Bb]uild/
+[Bb]uilds/
+
+# IDE files
+.vs/
+.idea/
+
+# VS Code workspace settings
+.vscode/
+
+# Visual Studio generated files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+
+# Unity crash reports
+sysinfo.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+# Unity project is inside flydronefly subfolder
+flydronefly/[Ll]ibrary/
+flydronefly/[Tt]emp/
+flydronefly/[Oo]bj/
+flydronefly/[Ll]ogs/
+flydronefly/[Uu]ser[Ss]ettings/
+flydronefly/[Mm]emoryCaptures/
+
+# Unity generated IDE files
+flydronefly/*.csproj
+flydronefly/*.sln
+flydronefly/*.slnx
+flydronefly/*.user
+flydronefly/*.suo
+
+# Nested VS Code settings
+flydronefly/.vscode/
+
+# Mac generated files
+.DS_Store
