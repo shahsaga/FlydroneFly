@@ -9,7 +9,7 @@ public class WaterMesh : MonoBehaviour
     public int resX = 100;
     public int resZ = 100;
 
-    void OnValidate() // This runs whenever you change a value in the Inspector
+    void OnValidate() // This runs whenever we change a value in the Inspector
     {
         GenerateMesh();
     }
