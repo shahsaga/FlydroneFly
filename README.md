@@ -42,3 +42,29 @@ Hoewever, the proepllers are not clearly visible in the Game view.
 Validation
 
 I tested the Drone by flying in different directions and observing its position, tilt angle and thrust. When the drone tilted forward, backward or sideways, its X and Z positions changed while its Y position remained constant. i also checked that the thrust increased when the drone tilted, compensating for gravity. The camera follows the drone without rotating with it. The propeller rotation was verified by observing the changing Y rotation valus in the inspector, although the propellers themseles are not clearly visible. The behaviour of the drone when lifting a crate will be tested after implementing the magnet.  
+
+Spring rope and magnet
+
+Spring rope was attached to the drone. The rope consists of sevral vertices with Rigidbody components. Spring forces are calculated between adjacent vertices using
+Hooke#s law. The first vertex is attached to the drone and the other can move freely.
+
+last vertex of the rope acts as magnet. When the magnet gets close enough to a crate, crate is attached to it and can be released by pressing space.
+
+Crates and buoyancy
+
+Crates with differect masses were added to the game. They have different colors based on their weight. The crates are placed on the water and buoyancy keep them floating.
+
+Rope force and breaking
+
+The force between adjacent rope vertices is calculated continously. The largest current rope fore and the maximum allowed are displayed on the screen in newtons. A maximum force of 750 N was used. if the force between the vertices becomes larger than this value, the rope breaks and the lower part of the rope falls freely. 
+
+Validation
+
+The rope was tested with different loads and while moving the drone. With a light 10kg crate and attached the system hanging from the drone, the displayed rope force was approximately 175-190 N. This is reasonable because the force also includes the mass of the movable rope vertices.
+The breaking limit was also tested by increasing the load on the roipe. The rope remained intact below 750 and broke when the force exceeded the maximum value.
+
+Game logic
+
+A clearly visible pink target area was added to land. Crates can be transported to this area with the drone and released by pressing space. Crates entering the target area are registred as delivered. A game manager keeps track of the number of delivered crates and the time since the start of the game. When all crates have been delivered, a mission completed message is displayed together with thw total time. If the rope breaks the game changes to a Game over state and informs the player that the rope has broken. The game can be restarted by pressing R. 
+
+
