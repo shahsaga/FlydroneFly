@@ -17,6 +17,16 @@ I tested the waves by adjusting the public variables in the Inspector during Pla
 - Frequency: Setting it to 1 resulted in one complete up-and-down oscillation per second.
 - Wavelength: Setting it to 10 created a visible distance of 10 meters between two wave crests.
 
+  Part 3: Applying Spring Forces (Hooke's Law)
+Implementation:
+Created `SpringRope.cs` to simulate an elastic band. The top vertex is kinematic (fixed), while the other vertices are affected by gravity via Rigidbody components. The script iterates through all adjacent pairs of vertices every FixedUpdate frame and applies forces based on Hooke's Law (\(F = k \cdot \Delta x\)). Equal and opposite forces are applied to both vertices to satisfy Newton's Third Law.
+
+Validation:
+I validated the rope physics using the following tests:
+1. Equilibrium and Stretch: When the rope stabilizes and hangs still, the longest distance is between the top two vertices, and the shortest is between the bottom two. This correctly shows that the top link carries the weight of the whole band.
+2. Hooke's Law Calculation: I verified the stretch of the top link using the formula \(\Delta \ell = (N - 1) \cdot m \cdot g / k\). With 10 vertices (\(N=10\), 9 movable), mass \(m=1\), gravity \(g \approx 9.81\), and spring constant \(k=500\), the expected stretch is \(\Delta \ell = 9 \cdot 1 \cdot 9.81 / 500 \approx 0.176\) meters. Visually observing the spacing in Play mode confirmed the top link stretches by approximately this amount.
+3. Return to Equilibrium: By dragging the top vertex horizontally during Play mode, the rope swings outwards and then smoothly returns to its vertical resting position, confirming that the damping (Rigidbody drag) works correctly and prevents endless oscillation.
+
 --- Completed Parts (Annika) ---
 
 Basic Manoeuvring: I improved the 3D model from Realistic Drone asset and implemented our own DroneController Script. The drone can be controlled using the
