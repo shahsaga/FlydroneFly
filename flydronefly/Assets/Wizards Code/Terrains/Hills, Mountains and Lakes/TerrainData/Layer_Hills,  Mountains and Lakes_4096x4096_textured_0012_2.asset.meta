@@ -1,15 +1,8 @@
 fileFormatVersion: 2
-guid: fc0eb0a9d7f3e814c8214b0f4839edbf
+guid: 0b81458ecc57b4daaaa0a6929e209820
 NativeFormatImporter:
   externalObjects: {}
-  mainObjectFileID: 8574412962073106934
+  mainObjectFileID: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 220273
-  packageName: Hills, Mountains and Lakes - Terrains, Stamps and Brushes
-  packageVersion: 1.0.3
-  assetPath: Assets/Wizards Code/Terrains/Hills, Mountains and Lakes/TerrainData/Layer_Hills,  Mountains and Lakes_4096x4096_textured_0012_2.asset
-  uploadId: 499601
