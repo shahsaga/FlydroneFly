@@ -27,6 +27,9 @@ I validated the rope physics using the following tests:
 2. Hooke's Law Calculation: I verified the stretch of the top link using the formula \(\Delta \ell = (N - 1) \cdot m \cdot g / k\). With 10 vertices (\(N=10\), 9 movable), mass \(m=1\), gravity \(g \approx 9.81\), and spring constant \(k=500\), the expected stretch is \(\Delta \ell = 9 \cdot 1 \cdot 9.81 / 500 \approx 0.176\) meters. Visually observing the spacing in Play mode confirmed the top link stretches by approximately this amount.
 3. Return to Equilibrium: By dragging the top vertex horizontally during Play mode, the rope swings outwards and then smoothly returns to its vertical resting position, confirming that the damping (Rigidbody drag) works correctly and prevents endless oscillation.
 
+Part 8:
+I created a custom particle system (Whirlwind.cs) without using Unity's built-in Particle System. Droplets are instantiated with a Rigidbody, given an upward cone velocity, and destroyed via Destroy() after a set lifetime. Linear Drag is set to 1 to simulate air resistance. In FixedUpdate, I apply three custom forces: an upward Lift force (12N), an Inward centripetal force (10N) to keep the droplets in a circle, and a Tangential Wind force. The Wind force grows with the height (Fo+b⋅h), which causes the droplets to spiral outwards at the top, creating a perfect funnel shape.
+
 --- Completed Parts (Annika) ---
 
 Basic Manoeuvring: I improved the 3D model from Realistic Drone asset and implemented our own DroneController Script. The drone can be controlled using the
